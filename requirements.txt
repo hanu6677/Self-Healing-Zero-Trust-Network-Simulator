@@ -1,0 +1,7 @@
+chstreamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+
+
